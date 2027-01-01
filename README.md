@@ -4,6 +4,8 @@
 
 **[문서단짝 1.0 받기](https://github.com/kimhk35/munseo-danjjak-download/releases/latest)**
 
+[화면 설명서 보기 (PDF, 48쪽)](https://github.com/kimhk35/munseo-danjjak-download/releases/latest/download/MunseoDanjjak-1.0-manual.pdf)
+
 ## 할 수 있는 일
 - 글꼴, 글자 크기, 줄 간격, 문자표를 바로 넣기
 - 표 테두리와 배경색, 표 모양 한 번에 입히기
@@ -22,4 +24,4 @@
 ## 알아 둘 점
 - 64비트 윈도우와 한컴 한글이 필요합니다. 한글 2022에서 시험했고, 다른 판은 아직 시험하지 않았습니다.
 - 한컴에서 만든 프로그램이 아닙니다.
-- SHA-256: `9b9b6bc69590bda814259e54fc1c7157093422e7111c93827dbb83e0ad8119f2`
+- SHA-256: `4374fd8df9da2ba042f0b754f3701a20de5ebe13240b8f3cd1510f30535e527b`
